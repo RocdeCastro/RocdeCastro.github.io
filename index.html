@@ -483,14 +483,14 @@
           <span class="badge">1.132 horas de curadoria economizadas em 2025 · 46,8% das falhas vinham da busca</span>
           <dl>
             <dt>Contexto</dt>
-            <dd>Os copilotos dos atendentes respondem a partir de bases de conhecimento escritas para pessoas: roteiros longos, com imagens, tabelas e jargão. Uma base pensada para leitura humana não é uma base pronta para recuperação por máquina.</dd>
+            <dd>Os copilotos dos atendentes respondem a partir de bases de conhecimento escritas para pessoas: roteiros longos, com imagens, tabelas e jargão, duplicados e às vezes conflitantes entre verticais. Uma base pensada para leitura humana não é uma base pronta para recuperação por máquina.</dd>
             <dt>Entrega</dt>
-            <dd>O time que montei e liderei construiu uma <strong>esteira de preparação</strong>. Primeiro, um agente lia os <strong>metadados</strong> de cada arquivo — última atualização, tempo sem edição, autoria, dono e risco — e separava o que estava pronto para uso do que precisava voltar para revisão; o que não tinha metadado ia para a governança. O conteúdo aprovado passava por transcrição de imagens, conversão de HTML para Markdown, geração de <strong>perguntas sintéticas</strong> e avaliação de precisão da recuperação.</dd>
+            <dd>O time que montei e liderei construiu uma <strong>esteira fim a fim, da ingestão à avaliação</strong>. <strong>Ingerir e estruturar:</strong> transcrição padronizada de imagens, tabelas e fluxos, em lote, e conversão de roteiros web e PDFs pesados em Markdown limpo — menos variação entre curadores e menos ruído de código para a IA. <strong>Sanitizar e unificar:</strong> prompts de diagnóstico leem metadados e coerência de cada roteiro — última atualização, dono, duplicidade, conflito — e separam o que está pronto para uso do que volta para revisão; um prompt de raciocínio profundo consolida bases dispersas numa fonte única. <strong>Avaliar:</strong> um gerador cria <strong>perguntas sintéticas na voz do atendente</strong>, sem o viés da escrita manual, e um avaliador mede completude, aponta alucinação e valida segurança.</dd>
             <dt class="result">Resultado</dt>
-            <dd class="result"><strong>1.132 horas de curadoria economizadas em 2025</strong>. A avaliação mostrou que <strong>46,8% das falhas vinham da busca</strong>: a reescrita seguiu em dual track com os ajustes de busca e de parâmetros do RAG, cada frente medida em separado.</dd>
+            <dd class="result"><strong>1.132 horas de curadoria economizadas em 2025</strong>. A sanitização ficou <strong>2,2× mais rápida</strong> e a unificação de bases, até <strong>8× mais rápida</strong> que o processo manual. A avaliação mostrou que <strong>46,8% das falhas vinham da busca</strong>: a reescrita seguiu em dual track com os ajustes de busca e de parâmetros do RAG, cada frente medida em separado.</dd>
           </dl>
           <div class="spacer"></div>
-          <div class="tags"><span class="chip ax">AX · avaliação</span><span class="chip">RAG</span><span class="chip">Bases de conhecimento</span><span class="chip">Perguntas sintéticas</span><span class="chip">Esteira de preparação</span></div>
+          <div class="tags"><span class="chip ax">AX · avaliação</span><span class="chip">RAG</span><span class="chip">Bases de conhecimento</span><span class="chip">Perguntas sintéticas</span><span class="chip">Sanitização</span><span class="chip">Fonte única de verdade</span></div>
         </article>
         <article class="case reveal" id="case-02">
           <div class="case-kicker"><span class="idx">02 —</span> Produto de dados</div>

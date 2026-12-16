@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Roc de Castro">
 <meta property="og:title" content="Roc de Castro · Portfólio de cases de IA generativa no atendimento">
-<meta property="og:description" content="9 cases de 2026: −39,8% no tempo estimado por interação, 450 mil interações analisadas e 3× capacidade na produção de roteiros.">
+<meta property="og:description" content="10 cases de 2026: −39,8% no tempo estimado por interação, 450 mil interações analisadas e 3× capacidade na produção de roteiros.">
 <meta property="og:url" content="https://rocdecastro.github.io/">
 <meta property="og:image" content="https://rocdecastro.github.io/og-pt.png?v=3">
 <meta property="og:image:width" content="1200">
@@ -450,19 +450,19 @@
           <span class="ax-n">1</span>
           <h3>O que o agente lê para agir?</h3>
           <p>Prompts, contexto, descrições de ferramentas, skills e o harness: o que fica com o LLM e o que fica com o código. É aqui que o agente entende o sistema ou adivinha.</p>
-          <p class="ax-cases">Cases <a href="#case-01">01</a>, <a href="#case-02">02</a>, <a href="#case-05">05</a> e <a href="#case-08">08</a></p>
+          <p class="ax-cases">Cases <a href="#case-02">02</a>, <a href="#case-03">03</a>, <a href="#case-04">04</a> e <a href="#case-06">06</a></p>
         </div>
         <div class="ax-card reveal">
           <span class="ax-n">2</span>
           <h3>O que a pessoa vê, controla e em que confia?</h3>
           <p>A resposta que quem usa o agente lê, os limites dele e o caminho seguro quando ele não sabe.</p>
-          <p class="ax-cases">Cases <a href="#case-05">05</a>, <a href="#case-06">06</a> e <a href="#case-09">09</a></p>
+          <p class="ax-cases">Cases <a href="#case-04">04</a>, <a href="#case-07">07</a> e <a href="#case-09">09</a></p>
         </div>
         <div class="ax-card reveal">
           <span class="ax-n">3</span>
           <h3>Como sabemos que funciona?</h3>
           <p>Curadoria humana e sintética, evals, testes pareados e de regressão antes de cada subida.</p>
-          <p class="ax-cases">Cases <a href="#case-01">01</a>, <a href="#case-03">03</a>, <a href="#case-04">04</a> e <a href="#case-07">07</a></p>
+          <p class="ax-cases">Cases <a href="#case-00">00</a>, <a href="#case-01">01</a>, <a href="#case-03">03</a>, <a href="#case-05">05</a> e <a href="#case-08">08</a></p>
         </div>
       </div>
     </div>
@@ -473,24 +473,39 @@
     <div class="wrap">
       <span class="kicker">Entregas de valor · 2026</span>
       <h2 class="display">Protótipos, produtos, <em>engenharia de prompt e contexto</em></h2>
-      <p class="lede">Arquitetura de prompts, agentes e skills aplicados ao atendimento, em nove <strong>cases</strong>: da revisão de bases de conhecimento à capacitação.</p>
+      <p class="lede">Arquitetura de prompts, agentes e skills aplicados ao atendimento, em dez <strong>cases</strong>: das bases de conhecimento para RAG à capacitação.</p>
 
       <div class="cases">
 
-        <article class="case reveal" id="case-01">
-          <div class="case-kicker"><span class="idx">01 —</span> Harness de agente</div>
-          <h3>Harness de revisão de bases de conhecimento: o LLM redige, o código audita</h3>
-          <span class="badge">Protótipo funcional em 2 dias · 31 → 5 divergências em 1 rodada</span>
+        <article class="case reveal" id="case-00">
+          <div class="case-kicker"><span class="idx">00 —</span> Base de conhecimento para IA</div>
+          <h3>Bases de conhecimento para RAG: preparar, curar e achar o gargalo certo</h3>
+          <span class="badge">1.132 horas de curadoria economizadas em 2025 · 46,8% das falhas vinham da busca</span>
           <dl>
-            <dt>Antes</dt>
-            <dd>Revisar e unificar bases de conhecimento com um megaprompt deixava tudo com o modelo: redigir, validar e dizer se a entrega estava pronta. Em bases grandes, a resposta estourava o limite de saída e seções inteiras se perdiam.</dd>
+            <dt>Contexto</dt>
+            <dd>Os copilotos dos atendentes respondem a partir de bases de conhecimento escritas para pessoas: roteiros longos, com imagens, tabelas e jargão. Quando a resposta erra, a primeira suspeita costuma ser o conteúdo.</dd>
             <dt>Entrega</dt>
-            <dd>Um <strong>harness</strong> em Streamlit em volta do modelo, construído com o Devin e ligado à plataforma interna de LLMs do banco. O <strong>LLM planeja e redige</strong> por subseção, em até 8 chamadas paralelas; se uma resposta estoura o limite de saída, o app divide a parte e refaz. O <strong>código prepara, monta e audita</strong>, sem rede. Só os trechos com divergência voltam ao modelo, e uma correção que piora a auditoria é desfeita. Auditoria favorável não vira aprovação: quem publica é o curador.</dd>
+            <dd><strong>Preparar:</strong> o time que montei e liderei criou um pipeline de curadoria com transcrição de imagens, conversão de HTML para Markdown, perguntas sintéticas e avaliação de precisão, para deixar as bases prontas para RAG. <strong>Curar:</strong> a curadoria do copiloto passou de amostras para 100% das conversas, com curadores humanos e sintéticos. <strong>Revisar:</strong> um protótipo de harness em que o LLM redige a base revisada e o código audita se cada linha tem origem no original.</dd>
             <dt class="result">Resultado</dt>
-            <dd class="result">Num caso de unificação de duas bases, as divergências caíram de <strong>31 para 5</strong> com uma rodada de correção pontual (no replay da versão final; a execução completa, com a 1ª versão da correção, terminou com 12), que também cortou a entrada fora do cache de <strong>215 mil para 67 mil tokens</strong> e a saída de 71 mil para 11 mil. O mesmo caso rodou em três modelos (GPT-4.1, GPT-5.2 e Claude Sonnet 5): o mais completo era cerca de 8× mais lento, e o padrão ficou no meio-termo.</dd>
+            <dd class="result"><strong>1.132 horas de curadoria economizadas em 2025</strong> e <strong>mais de 450 mil interações analisadas</strong>. A análise mostrou que <strong>46,8% das falhas vinham da busca</strong>, e não do conteúdo: a reescrita seguiu em dual track com os ajustes de busca e de parâmetros do RAG, cada frente medida em separado.</dd>
           </dl>
           <div class="spacer"></div>
-          <div class="tags"><span class="chip ax">AX · agente como usuário</span><span class="chip ax">AX · avaliação</span><span class="chip">Harness</span><span class="chip">Código determinístico</span><span class="chip">Humano no circuito</span><span class="chip">Protótipo</span></div>
+          <div class="tags"><span class="chip ax">AX · avaliação</span><span class="chip">RAG</span><span class="chip">Bases de conhecimento</span><span class="chip">Curadoria humana e sintética</span><span class="chip">Avaliação de LLM</span><span class="chip">Pipeline</span></div>
+        </article>
+        <article class="case reveal" id="case-01">
+          <div class="case-kicker"><span class="idx">01 —</span> Produto de dados</div>
+          <h3>Curadores sintéticos: análise de 100% das conversas do copiloto do atendente</h3>
+          <span class="badge">+450 mil interações · 35× a capacidade manual</span>
+          <dl>
+            <dt>Antes</dt>
+            <dd>Um curador humano só alcançava amostras de 30 conversas por agente a cada sprint. A prioridade dependia de percepção, e quase todo dislike virava problema de conteúdo.</dd>
+            <dt>Entrega</dt>
+            <dd>Um <strong>agente com duas skills</strong>: uma investiga as conversas em produção, a outra compara a performance das instruções dos agentes. O curador humano escolhe as análises, aprova o plano e recebe hipóteses e planos de ação por camada, com cada achado marcado como evidência, inferência ou hipótese.</dd>
+            <dt class="result">Resultado</dt>
+            <dd class="result"><strong>+450 mil interações</strong> analisadas por curadores humanos e sintéticos. Os achados levaram a <strong>191 procedimentos revisados</strong>, 9 novos e 4 novos prompts de instruções. Em um dos copilotos, <strong>35× a capacidade manual</strong>; em um piloto, <strong>+32 pts de likes</strong>. A maior parte das falhas era de <strong>busca</strong>, não de conteúdo, o que levou a priorização para a camada certa.</dd>
+          </dl>
+          <div class="spacer"></div>
+          <div class="tags"><span class="chip ax">AX · avaliação</span><span class="chip ax">AX · pessoa com agente</span><span class="chip">Curadoria</span><span class="chip">Agente + skills</span><span class="chip">Humano no circuito</span><span class="chip">Data Product</span></div>
         </article>
         <article class="case reveal" id="case-02">
           <div class="case-kicker"><span class="idx">02 —</span> Escala de conteúdo</div>
@@ -508,37 +523,22 @@
           <div class="tags"><span class="chip ax">AX · agente como usuário</span><span class="chip">Megaprompt</span><span class="chip">Knowledge System</span><span class="chip">SMEs</span><span class="chip">Escala</span></div>
         </article>
         <article class="case reveal" id="case-03">
-          <div class="case-kicker"><span class="idx">03 —</span> Produto de dados</div>
-          <h3>Curadores sintéticos: análise de 100% das conversas do copiloto do atendente</h3>
-          <span class="badge">+450 mil interações · 35× a capacidade manual</span>
+          <div class="case-kicker"><span class="idx">03 —</span> Harness de agente</div>
+          <h3>Harness de revisão de bases de conhecimento: o LLM redige, o código audita</h3>
+          <span class="badge">Protótipo funcional em 2 dias · 31 → 5 divergências em 1 rodada</span>
           <dl>
             <dt>Antes</dt>
-            <dd>Um curador humano só alcançava amostras de 30 conversas por agente a cada sprint. A prioridade dependia de percepção, e quase todo dislike virava problema de conteúdo.</dd>
+            <dd>Revisar e unificar bases de conhecimento com um megaprompt deixava tudo com o modelo: redigir, validar e dizer se a entrega estava pronta. Em bases grandes, a resposta estourava o limite de saída e seções inteiras se perdiam.</dd>
             <dt>Entrega</dt>
-            <dd>Um <strong>agente com duas skills</strong>: uma investiga as conversas em produção, a outra compara a performance das instruções dos agentes. O curador humano escolhe as análises, aprova o plano e recebe hipóteses e planos de ação por camada, com cada achado marcado como evidência, inferência ou hipótese.</dd>
+            <dd>Um <strong>harness</strong> em Streamlit em volta do modelo, construído com o Devin e ligado à plataforma interna de LLMs do banco. O <strong>LLM planeja e redige</strong> por subseção, em até 8 chamadas paralelas; se uma resposta estoura o limite de saída, o app divide a parte e refaz. O <strong>código prepara, monta e audita</strong>, sem rede. Só os trechos com divergência voltam ao modelo, e uma correção que piora a auditoria é desfeita. Auditoria favorável não vira aprovação: quem publica é o curador.</dd>
             <dt class="result">Resultado</dt>
-            <dd class="result"><strong>+450 mil interações</strong> analisadas por curadores humanos e sintéticos. Os achados levaram a <strong>191 procedimentos revisados</strong>, 9 novos e 4 novos prompts de instruções. Em um dos copilotos, <strong>35× a capacidade manual</strong>; em um piloto, <strong>+32 pts de likes</strong>. A maior parte das falhas era de <strong>busca</strong>, não de conteúdo, o que levou a priorização para a camada certa.</dd>
+            <dd class="result">Num caso de unificação de duas bases, as divergências caíram de <strong>31 para 5</strong> com uma rodada de correção pontual (no replay da versão final; a execução completa, com a 1ª versão da correção, terminou com 12), que também cortou a entrada fora do cache de <strong>215 mil para 67 mil tokens</strong> e a saída de 71 mil para 11 mil. O mesmo caso rodou em três modelos (GPT-4.1, GPT-5.2 e Claude Sonnet 5): o mais completo era cerca de 8× mais lento, e o padrão ficou no meio-termo.</dd>
           </dl>
           <div class="spacer"></div>
-          <div class="tags"><span class="chip ax">AX · avaliação</span><span class="chip ax">AX · pessoa com agente</span><span class="chip">Curadoria</span><span class="chip">Agente + skills</span><span class="chip">Humano no circuito</span><span class="chip">Data Product</span></div>
+          <div class="tags"><span class="chip ax">AX · agente como usuário</span><span class="chip ax">AX · avaliação</span><span class="chip">Harness</span><span class="chip">Código determinístico</span><span class="chip">Humano no circuito</span><span class="chip">Protótipo</span></div>
         </article>
         <article class="case reveal" id="case-04">
-          <div class="case-kicker"><span class="idx">04 —</span> Governança de prompts</div>
-          <h3>Ciclo determinístico de melhoria de taxonomia para transcrições de atendimento</h3>
-          <span class="badge">4.500 conversas pareadas · 100% de aderência ao contrato</span>
-          <dl>
-            <dt>Antes</dt>
-            <dd>Trocas de prompt de classificação aprovadas por impressão de leitura, sem medição comparável entre versões.</dd>
-            <dt>Entrega</dt>
-            <dd>Ciclo em três ambientes: o <strong>agente</strong> propõe o desafiante, o <strong>web app determinístico</strong> mede as duas versões nas mesmas conversas e o <strong>especialista</strong> arbitra os discordantes.</dd>
-            <dt class="result">Resultado</dt>
-            <dd class="result">Rodada v3 × v4 isolou <strong>1.538 casos decisivos</strong> (34,2% de discordância) para curadoria. Ganho de qualidade só é declarado depois do gabarito — o ciclo barrou uma falsa vitória.</dd>
-          </dl>
-          <div class="spacer"></div>
-          <div class="tags"><span class="chip ax">AX · avaliação</span><span class="chip">Taxonomia</span><span class="chip">Teste pareado</span><span class="chip">Governança</span><span class="chip">SME</span></div>
-        </article>
-        <article class="case reveal" id="case-05">
-          <div class="case-kicker"><span class="idx">05 —</span> Qualidade &amp; capacidade</div>
+          <div class="case-kicker"><span class="idx">04 —</span> Qualidade &amp; capacidade</div>
           <h3>Reengenharia de prompts nos agentes do copiloto do atendente</h3>
           <span class="badge">11/12 agentes em produção · −39,8% no tempo estimado por interação</span>
           <dl>
@@ -552,8 +552,38 @@
           <div class="spacer"></div>
           <div class="tags"><span class="chip ax">AX · agente como usuário</span><span class="chip ax">AX · pessoa com agente</span><span class="chip">Copiloto</span><span class="chip">Prompts V2</span><span class="chip">Tempo de leitura</span><span class="chip">Completude</span></div>
         </article>
+        <article class="case reveal" id="case-05">
+          <div class="case-kicker"><span class="idx">05 —</span> Curadoria em escala</div>
+          <h3>Curadoria data-driven e conferência de áudios na URA</h3>
+          <span class="badge">Dezenas de milhares de frases em 1 rodada · economia estimada de 45% na escuta</span>
+          <dl>
+            <dt>Antes</dt>
+            <dd>Curadoria varrendo planilhas linha a linha e conferência humana de todos os áudios.</dd>
+            <dt>Entrega</dt>
+            <dd><strong>Megaprompt V6</strong> que reconhece o tipo de base e devolve mini-casos com veredito e confiança, mais um <strong>web app de conferência</strong> de áudios e transcrições que roda 100% no navegador.</dd>
+            <dt class="result">Resultado</dt>
+            <dd class="result"><strong>74% das ligações</strong> do período analisado cobertas em uma rodada e <strong>45% de economia estimada</strong> na conferência humana — áudios acima de 85% de similaridade dispensam escuta.</dd>
+          </dl>
+          <div class="spacer"></div>
+          <div class="tags"><span class="chip ax">AX · avaliação</span><span class="chip">URA</span><span class="chip">Curadoria</span><span class="chip">ASR</span><span class="chip">Privacidade</span></div>
+        </article>
         <article class="case reveal" id="case-06">
-          <div class="case-kicker"><span class="idx">06 —</span> Experiência do cliente</div>
+          <div class="case-kicker"><span class="idx">06 —</span> Tom de voz</div>
+          <h3>Agente de tom de voz para mensageria de tracking de atendimento no WhatsApp</h3>
+          <span class="badge">133 máscaras adaptadas · −17% no tamanho</span>
+          <dl>
+            <dt>Antes</dt>
+            <dd>Templates operacionais longos e fora do guia de escrita do canal, com inconsistências difíceis de achar na leitura manual.</dd>
+            <dt>Entrega</dt>
+            <dd>Agente de Content Design (<strong>writer + auditoria, v9</strong>) que reescreve no tom do WhatsApp, conta caracteres e audita linha a linha, preservando cada unidade operacional.</dd>
+            <dt class="result">Resultado</dt>
+            <dd class="result"><strong>133 máscaras</strong> em Contas, Seguros e Crédito Imobiliário; média de 322 → 263 caracteres <strong>sem perda de informação</strong>. Em uso diário pelo time responsável pelas mensagens.</dd>
+          </dl>
+          <div class="spacer"></div>
+          <div class="tags"><span class="chip ax">AX · agente como usuário</span><span class="chip">Content Design</span><span class="chip">WhatsApp</span><span class="chip">Auditoria</span><span class="chip">Em uso</span></div>
+        </article>
+        <article class="case reveal" id="case-07">
+          <div class="case-kicker"><span class="idx">07 —</span> Experiência do cliente</div>
           <h3>Tradução de respostas operacionais em mensagens para o cliente final nas jornadas de Cartões</h3>
           <span class="badge">Em produção · 4.131 conversas analisadas</span>
           <dl>
@@ -569,35 +599,20 @@
           <div class="spacer"></div>
           <div class="tags"><span class="chip ax">AX · pessoa com agente</span><span class="chip ax">AX · avaliação</span><span class="chip">Cartões</span><span class="chip">Chat + voz</span><span class="chip">Guardrails</span><span class="chip">Avaliação cega</span></div>
         </article>
-        <article class="case reveal" id="case-07">
-          <div class="case-kicker"><span class="idx">07 —</span> Curadoria em escala</div>
-          <h3>Curadoria data-driven e conferência de áudios na URA</h3>
-          <span class="badge">Dezenas de milhares de frases em 1 rodada · economia estimada de 45% na escuta</span>
-          <dl>
-            <dt>Antes</dt>
-            <dd>Curadoria varrendo planilhas linha a linha e conferência humana de todos os áudios.</dd>
-            <dt>Entrega</dt>
-            <dd><strong>Megaprompt V6</strong> que reconhece o tipo de base e devolve mini-casos com veredito e confiança, mais um <strong>web app de conferência</strong> de áudios e transcrições que roda 100% no navegador.</dd>
-            <dt class="result">Resultado</dt>
-            <dd class="result"><strong>74% das ligações</strong> do período analisado cobertas em uma rodada e <strong>45% de economia estimada</strong> na conferência humana — áudios acima de 85% de similaridade dispensam escuta.</dd>
-          </dl>
-          <div class="spacer"></div>
-          <div class="tags"><span class="chip ax">AX · avaliação</span><span class="chip">URA</span><span class="chip">Curadoria</span><span class="chip">ASR</span><span class="chip">Privacidade</span></div>
-        </article>
         <article class="case reveal" id="case-08">
-          <div class="case-kicker"><span class="idx">08 —</span> Tom de voz</div>
-          <h3>Agente de tom de voz para mensageria de tracking de atendimento no WhatsApp</h3>
-          <span class="badge">133 máscaras adaptadas · −17% no tamanho</span>
+          <div class="case-kicker"><span class="idx">08 —</span> Governança de prompts</div>
+          <h3>Ciclo determinístico de melhoria de taxonomia para transcrições de atendimento</h3>
+          <span class="badge">4.500 conversas pareadas · 100% de aderência ao contrato</span>
           <dl>
             <dt>Antes</dt>
-            <dd>Templates operacionais longos e fora do guia de escrita do canal, com inconsistências difíceis de achar na leitura manual.</dd>
+            <dd>Trocas de prompt de classificação aprovadas por impressão de leitura, sem medição comparável entre versões.</dd>
             <dt>Entrega</dt>
-            <dd>Agente de Content Design (<strong>writer + auditoria, v9</strong>) que reescreve no tom do WhatsApp, conta caracteres e audita linha a linha, preservando cada unidade operacional.</dd>
+            <dd>Ciclo em três ambientes: o <strong>agente</strong> propõe o desafiante, o <strong>web app determinístico</strong> mede as duas versões nas mesmas conversas e o <strong>especialista</strong> arbitra os discordantes.</dd>
             <dt class="result">Resultado</dt>
-            <dd class="result"><strong>133 máscaras</strong> em Contas, Seguros e Crédito Imobiliário; média de 322 → 263 caracteres <strong>sem perda de informação</strong>. Em uso diário pelo time responsável pelas mensagens.</dd>
+            <dd class="result">Rodada v3 × v4 isolou <strong>1.538 casos decisivos</strong> (34,2% de discordância) para curadoria. Ganho de qualidade só é declarado depois do gabarito — o ciclo barrou uma falsa vitória.</dd>
           </dl>
           <div class="spacer"></div>
-          <div class="tags"><span class="chip ax">AX · agente como usuário</span><span class="chip">Content Design</span><span class="chip">WhatsApp</span><span class="chip">Auditoria</span><span class="chip">Em uso</span></div>
+          <div class="tags"><span class="chip ax">AX · avaliação</span><span class="chip">Taxonomia</span><span class="chip">Teste pareado</span><span class="chip">Governança</span><span class="chip">SME</span></div>
         </article>
         <article class="case reveal" id="case-09">
           <div class="case-kicker"><span class="idx">09 —</span> Capacitação e facilitação</div>

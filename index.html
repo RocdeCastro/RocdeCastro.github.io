@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Roc de Castro">
 <meta property="og:title" content="Roc de Castro · Portfólio de cases de IA generativa no atendimento">
-<meta property="og:description" content="Dez cases de IA generativa no atendimento: −39,8% no tempo estimado por interação, 450 mil interações analisadas e um time montado do zero.">
+<meta property="og:description" content="Dez cases de IA generativa no atendimento: −39,8% no tempo estimado por interação, 450 mil interações analisadas e 1.132 horas de curadoria economizadas.">
 <meta property="og:url" content="https://rocdecastro.github.io/">
 <meta property="og:image" content="https://rocdecastro.github.io/og-pt.png?v=4">
 <meta property="og:image:width" content="1200">
@@ -223,24 +223,23 @@
   .legend { display: none; }
 
   /* Entregas */
-  .cases { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 56px; }
-  .cases > .case:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .cases { display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px; margin-top: 56px; }
   .case {
-    display: flex; flex-direction: column; padding: 32px 32px 26px; background: var(--surface);
+    display: flex; flex-direction: column; padding: 36px; background: var(--surface);
     border: 1px solid var(--border-light); border-radius: var(--rx); box-shadow: var(--shadow-sm);
     transition: box-shadow var(--tr), border-color var(--tr), transform var(--tr);
   }
   .case:hover { box-shadow: var(--shadow-md); border-color: var(--border); transform: translateY(-2px); }
   .case-kicker { font-family: var(--sans); font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
   .case-kicker .idx { color: var(--text-muted); }
-  .case h3 { margin: 12px 0 16px; font-family: var(--serif); font-size: 23px; font-weight: 500; line-height: 1.3; }
+  .case h3 { text-wrap: balance; margin: 12px 0 14px; font-family: var(--serif); font-size: 26px; font-weight: 500; line-height: 1.3; }
   .case .badge { align-self: flex-start; }
-  .case dl { margin: 22px 0 0; display: grid; grid-template-columns: 92px minmax(0, 1fr); column-gap: 16px; }
+  .case dl { margin: 24px 0 0; display: grid; grid-template-columns: 140px minmax(0, 1fr); font-family: var(--sans); font-size: 15px; line-height: 1.65; }
   .case dt, .case dd { padding: 12px 0; border-top: 1px solid var(--border-light); }
-  .case dt { font-family: var(--sans); font-size: 10.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--text-muted); padding-top: 15px; }
-  .case dd { margin: 0; font-size: 15px; line-height: 1.65; color: var(--text-secondary); }
+  .case dt { font-weight: 700; color: var(--text-secondary); }
+  .case dd { margin: 0; }
   .case dd strong { color: var(--text); }
-  .case dt.result { color: var(--accent); }
+  .case dt.result { color: var(--text); }
   .case dd.result { color: var(--text); }
   .case .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 20px; }
   .case dl + .tags { border-top: 1px solid var(--border-light); margin-top: auto; }
@@ -328,7 +327,6 @@
     .portrait { justify-self: start; max-width: 280px; order: -1; }
     .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 24px; margin-top: 56px; }
     .elo-grid { grid-template-columns: minmax(0, 1fr); gap: 40px; }
-    .cases { grid-template-columns: minmax(0, 1fr); }
     .ax-grid { grid-template-columns: minmax(0, 1fr); }
     .medium-cards { grid-template-columns: minmax(0, 1fr); }
     .research-link .medium-card { flex-direction: column; align-items: flex-start; }
@@ -364,10 +362,9 @@
   .case .how summary::-webkit-details-marker { display: none; }
   .case .how summary::after { content: "+"; font-size: 18px; font-weight: 400; line-height: 1; }
   .case .how[open] summary::after { content: "−"; }
-  .case .how ul { margin: 0; padding: 2px 0 14px 18px; }
+  .case .how ul { margin: 0; padding: 2px 0 14px 18px; font-family: var(--sans); }
   .case .how li { margin: 0 0 8px; font-size: 14px; line-height: 1.6; color: var(--text-secondary); }
   .case .how li strong { color: var(--text); }
-  .lead-foot { margin: 28px 0 0; font-size: 16px; color: var(--text-secondary); }
   @media (max-width: 640px) {
     .slide:not(.hero) { padding: 56px 0; }
     .ax-grid { gap: 12px; margin-top: 28px; }
@@ -429,7 +426,7 @@
         <div>
           <span class="kicker">Portfólio · 2026</span>
           <h1>Roc de Castro <span class="tagline"><em>Produtos com IA</em>, agent experience (AX) e design conversacional.</span></h1>
-          <p class="lede">Crio produtos de <strong>IA generativa para atendimento</strong>. De 2024 a 2026, liderei um time de pesquisa e produtos de IA no Itaú, na frente de Voz, Dados e IA. Meu foco é agent experience (AX): como os agentes de IA leem prompts, contexto e ferramentas, e como as pessoas trabalham com eles.</p>
+          <p class="lede">Crio produtos de <strong>IA generativa para atendimento</strong>. De 2024 a 2026, liderei um time de pesquisa e produtos de IA no <strong>Itaú</strong>. Antes, no <strong>Magalu</strong>, liderei o design conversacional do Cérebro da Lu, o primeiro assistente com IA generativa da empresa. Cuido dos dois lados da conversa: o que o agente de IA lê para agir e o que a pessoa vê, controla e em que confia.</p>
           <div class="actions">
             <a class="btn btn-primary" href="https://wa.me/5511966444892?text=Ol%C3%A1%2C%20Roc!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener">Falar comigo no WhatsApp <span class="arrow">→</span></a>
             <a class="btn" href="#entregas">Ver cases</a>
@@ -463,33 +460,6 @@
           <div class="stat-label">anos construindo produtos digitais e conversacionais</div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- ============ LIDERANÇA ============ -->
-  <section class="slide compact" id="lideranca">
-    <div class="wrap">
-      <span class="kicker">Liderança</span>
-      <h2 class="display">Um time do zero e <em>duas pessoas que viraram PM</em></h2>
-      <p class="lede">O Itaú me contratou para montar, capacitar e liderar um time de pesquisa e produtos de curadoria. Somando Itaú, games e internet, são cerca de nove anos liderando equipes.</p>
-      <div class="ax-grid">
-        <div class="ax-card reveal">
-          <span class="ax-n">6</span>
-          <h3>pessoas no time que montei</h3>
-          <p>Gente que já estava no banco e contratações novas: analistas, designers e uma PM. Liderei o time por quase dois anos e acumulei o papel de PM até contratar uma.</p>
-        </div>
-        <div class="ax-card reveal">
-          <span class="ax-n">2</span>
-          <h3>pessoas desenvolvidas até PM</h3>
-          <p>Treinei uma analista sênior para a posição e defendi a promoção dela por mérito. A PM que contratei foi promovida e cuida de uma comunidade com mais de 100 pessoas.</p>
-        </div>
-        <div class="ax-card reveal">
-          <span class="ax-n">+10</span>
-          <h3>squads com liderança técnica</h3>
-          <p>Como especialista, trabalhei com PMs, cientistas de dados e designers de cartões, seguros, veículos, contas e outros negócios, do experimento à produção.</p>
-        </div>
-      </div>
-      <p class="lead-foot">Antes, no Magalu, fui líder técnico de designers e participei das entrevistas de mais de dez contratações.</p>
     </div>
   </section>
 
@@ -802,7 +772,7 @@
           </div>
           <div class="traj-card">
             <h3>Pioneirismo digital</h3>
-            <p>Vencedor do <strong>prêmio iBest 2001</strong> como gerente do Guga.com na Globo.com e finalista do <strong>2017 Webby Awards</strong> (campanha para o Google).</p>
+            <p>Vencedor do <strong>prêmio iBest 2001</strong> como gerente do Guga.com, portal feito com a Globo.com, e finalista do <strong>2017 Webby Awards</strong> (campanha para o Google).</p>
           </div>
         </div>
       </details>

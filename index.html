@@ -31,6 +31,10 @@
     if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     document.documentElement.setAttribute('data-theme', t);
     document.documentElement.classList.add('js');
+    if (location.hash) {
+      document.documentElement.style.scrollBehavior = 'auto';
+      addEventListener('load', function () { setTimeout(function () { document.documentElement.style.scrollBehavior = ''; }, 300); });
+    }
   })();
 </script>
 <style>
@@ -280,7 +284,8 @@
 
   /* Revelação suave ao rolar (só com JS) */
   .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity 600ms ease, transform 600ms ease; }
-  .js .reveal.in { opacity: 1; transform: none; }
+  .js .reveal.in, .js .reveal:target { opacity: 1; transform: none; }
+  .case { scroll-margin-top: 20px; }
 
   /* Textos no Medium + link da pesquisa (mesmo modelo de card da página da pesquisa) */
   .slide.compact { padding: 80px 0; }
@@ -486,12 +491,12 @@
             <dt class="result">Resultado</dt>
             <dd class="result"><strong>1.132 horas de curadoria economizadas em 2025</strong>. A sanitização ficou <strong>2,2× mais rápida</strong> e a unificação de bases, <strong>até 8×</strong>. Cada conteúdo passou a ser medido a partir de uma <strong>calculadora de saúde da base</strong>.</dd>
           </dl>
-          <details class="how">
+          <details class="how" open>
             <summary>Como funciona</summary>
             <ul>
               <li><strong>Ingestão:</strong> transcrição padronizada de imagens, tabelas e fluxos, em lote, e conversão de roteiros web e PDFs pesados em Markdown limpo.</li>
               <li><strong>Sanitização:</strong> prompts de diagnóstico leem última atualização, dono, duplicidade e conflito de cada roteiro; um prompt de raciocínio profundo consolida as bases.</li>
-              <li><strong>Avaliação:</strong> um gerador cria milhares de perguntas sintéticas a partir dos próprios roteiros; um avaliador mede completude, aponta alucinação e valida segurança.</li>
+              <li><strong>Avaliação:</strong> um gerador cria milhares de perguntas sintéticas a partir dos próprios roteiros; um avaliador mede embasamento, completude, aponta alucinação e valida segurança.</li>
               <li><strong>Calculadora de saúde da base:</strong> considera atualização, similaridade, dono do conteúdo, volumetria de acessos e avaliação dos operadores.</li>
             </ul>
           </details>
@@ -510,7 +515,7 @@
             <dt class="result">Resultado</dt>
             <dd class="result"><strong>Mais de 450 mil interações</strong> analisadas por curadores humanos e sintéticos, que levaram a <strong>191 procedimentos revisados</strong> e 9 novos. Em um dos copilotos, <strong>35× a capacidade manual</strong>; em um piloto, <strong>+32 pontos de likes</strong>.</dd>
           </dl>
-          <details class="how">
+          <details class="how" open>
             <summary>Como funciona</summary>
             <ul>
               <li>Duas skills: uma investiga as conversas em produção, a outra compara a performance das instruções dos agentes.</li>
@@ -533,7 +538,7 @@
             <dt class="result">Resultado</dt>
             <dd class="result"><strong>−73% no tempo de reescrita</strong> de um roteiro de 60 páginas: 60 horas previstas, <strong>16 realizadas</strong>. A produção foi de 7 para <strong>409 fichas técnicas</strong>, cerca de 3× a capacidade do time. Uma consultoria externa adotou o fluxo como padrão.</dd>
           </dl>
-          <details class="how">
+          <details class="how" open>
             <summary>Como funciona</summary>
             <ul>
               <li>O megaprompt revisa o roteiro que existe, não cria um novo do zero.</li>
@@ -557,7 +562,7 @@
             <dt class="result">Resultado</dt>
             <dd class="result">Na unificação de duas bases, as divergências caíram de <strong>31 para 5</strong> com uma rodada de correção. O número é do replay da versão final; a execução completa, com a 1ª versão da correção, terminou com 12.</dd>
           </dl>
-          <details class="how">
+          <details class="how" open>
             <summary>Como funciona</summary>
             <ul>
               <li>Streamlit, construído com o Devin e ligado à plataforma interna de LLMs do banco.</li>
@@ -583,7 +588,7 @@
             <dt class="result">Resultado</dt>
             <dd class="result"><strong>−39,8% no tempo estimado por interação</strong> nos 9 agentes com cálculo completo e <strong>+26 pontos de completude</strong> média. 89,4% do ganho veio do atendente ler menos, não do modelo responder mais rápido.</dd>
           </dl>
-          <details class="how">
+          <details class="how" open>
             <summary>Como funciona</summary>
             <ul>
               <li>De 256 a 1.007 pares de pergunta e resposta por agente antes de cada subida.</li>
@@ -636,7 +641,7 @@
             <dt class="result">Resultado</dt>
             <dd class="result">A medição mostrou onde agir: no <strong>fechamento</strong> da conversa. Quando o atendente confirmava que a dúvida foi resolvida, a <strong>rechamada em 2 dias caía a zero</strong> na amostra.</dd>
           </dl>
-          <details class="how">
+          <details class="how" open>
             <summary>Como funciona</summary>
             <ul>
               <li>3.304 julgamentos às cegas (118 ligações × 28 critérios), cruzados com rechamada, transferência e CSAT.</li>
@@ -657,7 +662,7 @@
             <dt class="result">Resultado</dt>
             <dd class="result">De 4.500 conversas, o teste separou <strong>1.538 casos decisivos</strong> (34,2% de discordância) para o especialista olhar. E barrou uma melhoria que era só aparente.</dd>
           </dl>
-          <details class="how">
+          <details class="how" open>
             <summary>Como funciona</summary>
             <ul>
               <li>O web app é determinístico: a mesma entrada dá sempre a mesma medida. A rodada fechou com 100% de aderência ao contrato de saída.</li>
@@ -679,7 +684,7 @@
             <dt class="result">Resultado</dt>
             <dd class="result">Comunidade de prática com sessões recorrentes, <strong>multiplicadores formados nos squads</strong>, um framework de avaliação de IA e <strong>mais de 50 agentes publicados</strong> no Copilot 365.</dd>
           </dl>
-          <details class="how">
+          <details class="how" open>
             <summary>Como funciona</summary>
             <ul>
               <li><strong>Exemplos:</strong> <em>Escalando produtividade sem escalar risco</em> (palestra), <em>Avaliação de agentes de IA</em> (capacitação em evals), <em>AI Canvas: copiloto de atendimento</em> (workshop), <em>Bases de conhecimento para IA no atendimento bancário</em> (workshop) e <em>Agentes para produtividade no dia a dia</em> (sessão).</li>

@@ -31,6 +31,10 @@
     if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     document.documentElement.setAttribute('data-theme', t);
     document.documentElement.classList.add('js');
+    if (location.hash) {
+      document.documentElement.style.scrollBehavior = 'auto';
+      addEventListener('load', function () { setTimeout(function () { document.documentElement.style.scrollBehavior = ''; }, 300); });
+    }
   })();
 </script>
 <style>
@@ -280,7 +284,8 @@
 
   /* Revelação suave ao rolar (só com JS) */
   .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity 600ms ease, transform 600ms ease; }
-  .js .reveal.in { opacity: 1; transform: none; }
+  .js .reveal.in, .js .reveal:target { opacity: 1; transform: none; }
+  .case { scroll-margin-top: 20px; }
 
   /* Textos no Medium + link da pesquisa (mesmo modelo de card da página da pesquisa) */
   .slide.compact { padding: 80px 0; }
@@ -486,12 +491,12 @@
             <dt class="result">Result</dt>
             <dd class="result"><strong>1,132 curation hours saved in 2025</strong>. Sanitization got <strong>2.2× faster</strong> and merging knowledge bases <strong>up to 8× faster</strong>. Every piece of content came to be measured with a <strong>knowledge base health calculator</strong>.</dd>
           </dl>
-          <details class="how">
+          <details class="how" open>
             <summary>How it works</summary>
             <ul>
               <li><strong>Ingestion:</strong> standardized batch transcription of images, tables and flows, and conversion of web scripts and heavy PDFs into clean Markdown.</li>
               <li><strong>Sanitization:</strong> diagnostic prompts read each script’s last update, owner, duplicates and conflicts; a deep-reasoning prompt consolidates the bases.</li>
-              <li><strong>Evaluation:</strong> a generator creates thousands of synthetic questions from the scripts themselves; an evaluator measures completeness, flags hallucinations and checks safety.</li>
+              <li><strong>Evaluation:</strong> a generator creates thousands of synthetic questions from the scripts themselves; an evaluator measures groundedness and completeness, flags hallucinations and checks safety.</li>
               <li><strong>Knowledge base health calculator:</strong> looks at last update, similarity, content owner, access volume and ratings from call center reps.</li>
             </ul>
           </details>
@@ -510,7 +515,7 @@
             <dt class="result">Result</dt>
             <dd class="result"><strong>450,000+ interactions</strong> analyzed by human and synthetic curators, leading to <strong>191 revised procedures</strong> and 9 new ones. In one copilot, <strong>35× the manual capacity</strong>; in a pilot, <strong>+32 points in likes</strong>.</dd>
           </dl>
-          <details class="how">
+          <details class="how" open>
             <summary>How it works</summary>
             <ul>
               <li>Two skills: one investigates production conversations, the other compares how the agents’ instructions perform.</li>
@@ -533,7 +538,7 @@
             <dt class="result">Result</dt>
             <dd class="result"><strong>−73% rewriting time</strong> on a 60-page script: 60 hours planned, <strong>16 spent</strong>. Output went from 7 to <strong>409 technical sheets</strong>, about 3× the team’s capacity. An outside consultancy adopted the workflow as its standard.</dd>
           </dl>
-          <details class="how">
+          <details class="how" open>
             <summary>How it works</summary>
             <ul>
               <li>The megaprompt revises the existing script; it doesn’t write a new one from scratch.</li>
@@ -557,7 +562,7 @@
             <dt class="result">Result</dt>
             <dd class="result">When merging two bases, discrepancies fell from <strong>31 to 5</strong> after one round of fixes. That figure comes from a replay on the final version; the full run, on the first version of the fix, ended at 12.</dd>
           </dl>
-          <details class="how">
+          <details class="how" open>
             <summary>How it works</summary>
             <ul>
               <li>Streamlit, built with Devin and connected to the bank’s internal LLM platform.</li>
@@ -583,7 +588,7 @@
             <dt class="result">Result</dt>
             <dd class="result"><strong>−39.8% estimated time per interaction</strong> across the 9 agents with complete measurement and <strong>+26 points of average completeness</strong>. 89.4% of the gain came from reps reading less, not from the model answering faster.</dd>
           </dl>
-          <details class="how">
+          <details class="how" open>
             <summary>How it works</summary>
             <ul>
               <li>256 to 1,007 question-and-answer pairs per agent before each release.</li>
@@ -636,7 +641,7 @@
             <dt class="result">Result</dt>
             <dd class="result">Measurement showed where to act: the <strong>close</strong> of the conversation. When the rep confirmed the issue was resolved, <strong>2-day callbacks dropped to zero</strong> in the sample.</dd>
           </dl>
-          <details class="how">
+          <details class="how" open>
             <summary>How it works</summary>
             <ul>
               <li>3,304 blind judgments (118 calls × 28 criteria), cross-checked against callbacks, transfers and CSAT.</li>
@@ -657,7 +662,7 @@
             <dt class="result">Result</dt>
             <dd class="result">Out of 4,500 conversations, the test isolated <strong>1,538 decisive cases</strong> (34.2% disagreement) for the expert to review. It also caught an improvement that only looked like one.</dd>
           </dl>
-          <details class="how">
+          <details class="how" open>
             <summary>How it works</summary>
             <ul>
               <li>The web app is deterministic: the same input always gives the same measurement. The round closed with 100% adherence to the output contract.</li>
@@ -679,7 +684,7 @@
             <dt class="result">Result</dt>
             <dd class="result">A community of practice with recurring sessions, <strong>champions trained across squads</strong>, an AI evaluation framework and <strong>50+ agents published</strong> in Copilot 365.</dd>
           </dl>
-          <details class="how">
+          <details class="how" open>
             <summary>How it works</summary>
             <ul>
               <li><strong>Examples:</strong> <em>Scaling productivity without scaling risk</em> (talk), <em>Evaluating AI agents</em> (evals training), <em>AI Canvas: customer service copilot</em> (workshop), <em>Knowledge bases for AI in banking service</em> (workshop) and <em>AI agents for everyday productivity</em> (session).</li>

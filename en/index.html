@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Roc de Castro: AI product, agent experience (AX) and conversational design</title>
-<meta name="description" content="Roc de Castro's portfolio: generative AI products and experience for customer service. Prompt and context engineering, agents, skills and data-driven curation.">
+<meta name="description" content="Roc de Castro's portfolio: product and experience leadership in generative AI for customer service. Cases on copilots, knowledge bases, curation and enablement.">
 <link rel="canonical" href="https://rocdecastro.github.io/en/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Roc de Castro">
 <meta property="og:title" content="Roc de Castro · Generative AI case portfolio for customer service">
-<meta property="og:description" content="9 cases from 2026: −39.8% estimated time per interaction, 450,000 interactions analyzed and 3× script production capacity.">
+<meta property="og:description" content="Ten generative AI cases in customer service: −39.8% estimated time per interaction, 450,000 interactions analyzed and a team built from scratch.">
 <meta property="og:url" content="https://rocdecastro.github.io/en/">
-<meta property="og:image" content="https://rocdecastro.github.io/og-en.png?v=3">
+<meta property="og:image" content="https://rocdecastro.github.io/og-en.png?v=4">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="627">
 <meta property="og:image:alt" content="Roc de Castro">
@@ -358,6 +358,33 @@
     .case dd { border-top: 0; padding-top: 4px; }
     .cta-pill { border-radius: var(--rx); font-size: 14px; }
   }
+  /* Como funciona (detalhe técnico dos cases) */
+  .case .how { margin-top: 4px; border-top: 1px solid var(--border-light); }
+  .case .how summary { display: flex; align-items: center; justify-content: space-between; min-height: 44px; cursor: pointer; list-style: none; font-family: var(--sans); font-size: 13px; font-weight: 600; color: var(--accent); }
+  .case .how summary::-webkit-details-marker { display: none; }
+  .case .how summary::after { content: "+"; font-size: 18px; font-weight: 400; line-height: 1; }
+  .case .how[open] summary::after { content: "−"; }
+  .case .how ul { margin: 0; padding: 2px 0 14px 18px; }
+  .case .how li { margin: 0 0 8px; font-size: 14px; line-height: 1.6; color: var(--text-secondary); }
+  .case .how li strong { color: var(--text); }
+  .lead-foot { margin: 28px 0 0; font-size: 16px; color: var(--text-secondary); }
+  @media (max-width: 640px) {
+    .slide:not(.hero) { padding: 56px 0; }
+    .ax-grid { gap: 12px; margin-top: 28px; }
+    .ax-card { display: grid; grid-template-columns: 52px minmax(0, 1fr); align-items: baseline; padding: 18px 18px 16px; }
+    .ax-card .ax-n { font-size: 26px; }
+    .ax-card h3 { margin: 0 0 6px; font-size: 19px; }
+    .ax-card p { grid-column: 1 / -1; }
+    .ax-card .ax-cases { padding-top: 10px; }
+    .cases { gap: 16px; margin-top: 32px; }
+    .case h3 { margin: 8px 0 12px; }
+    .case dl { margin-top: 12px; }
+    .case dt, .case dt:first-of-type { padding-top: 10px; }
+    .case dd { padding-bottom: 8px; line-height: 1.6; }
+    .case .spacer { display: none; }
+    .case .tags { padding-top: 12px; }
+    .case .tags .chip:not(.ax) { display: none; }
+  }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *, *::before, *::after { transition: none !important; }
@@ -402,7 +429,7 @@
         <div>
           <span class="kicker">Portfolio · 2026</span>
           <h1>Roc de Castro <span class="tagline"><em>AI product</em>, agent experience (AX) and conversational design.</span></h1>
-          <p class="lede">I build <strong>generative AI products for customer service</strong> at Itaú Unibanco, in the Voice, Data and AI division. I work on agent experience (AX): how AI agents read prompts, context and tools, and how people work with them.</p>
+          <p class="lede">I create <strong>generative AI products for customer service</strong>. From 2024 to 2026 I built and led a team at Itaú Unibanco, in the Voice, Data and AI division. My focus is agent experience (AX): how AI agents read prompts, context and tools, and how people work with them.</p>
           <div class="actions">
             <a class="btn btn-primary" href="https://wa.me/5511966444892?text=Hi%20Roc!%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener">Message me on WhatsApp <span class="arrow">→</span></a>
             <a class="btn" href="#entregas">See the work</a>
@@ -425,7 +452,7 @@
         </div>
         <div class="stat reveal">
           <div class="stat-value">3×</div>
-          <div class="stat-label">faster production and review of knowledge content for contact centers</div>
+          <div class="stat-label">the team’s capacity to produce scripts for contact centers</div>
         </div>
         <div class="stat reveal">
           <div class="stat-value">450,000</div>
@@ -436,6 +463,33 @@
           <div class="stat-label">years building digital and conversational products</div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- ============ LIDERANÇA ============ -->
+  <section class="slide compact" id="leadership">
+    <div class="wrap">
+      <span class="kicker">Leadership</span>
+      <h2 class="display">A team built from scratch and <em>two people who became PMs</em></h2>
+      <p class="lede">Itaú hired me to build, train and lead a team in curation research and products. Across Itaú, games and internet companies, I’ve led teams for about nine years.</p>
+      <div class="ax-grid">
+        <div class="ax-card reveal">
+          <span class="ax-n">6</span>
+          <h3>people on the team I built</h3>
+          <p>A mix of people already at the bank and new hires: analysts, designers and a PM. I led the team for almost two years and doubled as its PM until I hired one.</p>
+        </div>
+        <div class="ax-card reveal">
+          <span class="ax-n">2</span>
+          <h3>people developed into PMs</h3>
+          <p>I trained a senior analyst for the role and made the case for her merit promotion. The PM I hired was promoted too and now runs a community of 100+ people.</p>
+        </div>
+        <div class="ax-card reveal">
+          <span class="ax-n">10+</span>
+          <h3>squads under technical leadership</h3>
+          <p>As a specialist, I worked with PMs, data scientists and designers across cards, insurance, vehicles, accounts and other businesses, from experiment to production.</p>
+        </div>
+      </div>
+      <p class="lead-foot">Before that, at Magalu, I was a technical lead for designers and took part in the interviews for more than ten hires.</p>
     </div>
   </section>
 
@@ -450,19 +504,19 @@
           <span class="ax-n">1</span>
           <h3>What does the agent read before it acts?</h3>
           <p>Prompts, context, tool descriptions, skills and the harness: what stays with the LLM and what stays with code. This is where the agent understands the system, or guesses.</p>
-          <p class="ax-cases">Cases <a href="#case-03">03</a>, <a href="#case-04">04</a>, <a href="#case-05">05</a> and <a href="#case-09">09</a></p>
+          <p class="ax-cases">Cases <a href="#case-03">03</a>, <a href="#case-04">04</a>, <a href="#case-05">05</a> and <a href="#case-07">07</a></p>
         </div>
         <div class="ax-card reveal">
           <span class="ax-n">2</span>
           <h3>What does the person see, control and trust?</h3>
           <p>The answer the person using the agent reads, its limits and the safe path when it doesn't know.</p>
-          <p class="ax-cases">Cases <a href="#case-02">02</a>, <a href="#case-03">03</a> and <a href="#case-08">08</a></p>
+          <p class="ax-cases">Cases <a href="#case-02">02</a>, <a href="#case-05">05</a>, <a href="#case-08">08</a> and <a href="#case-10">10</a></p>
         </div>
         <div class="ax-card reveal">
           <span class="ax-n">3</span>
           <h3>How do we know it works?</h3>
           <p>Human and synthetic curation, evals, paired and regression tests before every release.</p>
-          <p class="ax-cases">Cases <a href="#case-01">01</a>, <a href="#case-06">06</a>, <a href="#case-07">07</a> and <a href="#case-09">09</a></p>
+          <p class="ax-cases">Cases <a href="#case-01">01</a>, <a href="#case-02">02</a>, <a href="#case-04">04</a>, <a href="#case-06">06</a>, <a href="#case-08">08</a> and <a href="#case-09">09</a></p>
         </div>
       </div>
     </div>
@@ -471,158 +525,226 @@
   <!-- ============ ENTREGAS ============ -->
   <section class="slide" id="entregas">
     <div class="wrap">
-      <span class="kicker">Delivered value · 2026</span>
-      <h2 class="display">Prototypes, products, <em>prompt and context engineering</em></h2>
-      <p class="lede">Prompt, agent and skill architecture applied to customer service, in nine <strong>cases</strong>: from prompt re-engineering to enablement.</p>
+      <span class="kicker">Cases · 2025–2026</span>
+      <h2 class="display">Ten customer service problems <em>and what changed in each</em></h2>
+      <p class="lede">All from Itaú. Each <strong>case</strong> goes from problem to result, and the technical side is under “How it works”.</p>
 
       <div class="cases">
 
         <article class="case reveal" id="case-01">
-          <div class="case-kicker"><span class="idx">01 —</span> Data product</div>
-          <h3>Synthetic curators: analyzing 100% of the agent-assist copilot's conversations</h3>
+          <div class="case-kicker"><span class="idx">01 ·</span> Knowledge base for AI</div>
+          <h3>Knowledge bases for RAG: scripts written for people, made ready for AI</h3>
+          <span class="badge">1,132 curation hours saved in 2025 · knowledge bases merged up to 8× faster</span>
+          <dl>
+            <dt>Context</dt>
+            <dd>Copilots answer service reps from scripts written for people: long, full of images and jargon, sometimes in conflict across areas. They worked for reading but weren’t ready for AI search.</dd>
+            <dt>Delivery</dt>
+            <dd>The team I built and led created a <strong>pipeline from ingestion to evaluation</strong>. It cleans scripts, merges scattered bases into a single source and tests it all with questions phrased the way reps ask them.</dd>
+            <dt class="result">Result</dt>
+            <dd class="result"><strong>1,132 curation hours saved in 2025</strong>. Sanitization got <strong>2.2× faster</strong> and merging knowledge bases <strong>up to 8× faster</strong>. From then on, every version of a base was measured for completeness and hallucination.</dd>
+          </dl>
+          <details class="how">
+            <summary>How it works</summary>
+            <ul>
+              <li><strong>Ingestion:</strong> standardized batch transcription of images, tables and flows, and conversion of web scripts and heavy PDFs into clean Markdown.</li>
+              <li><strong>Sanitization:</strong> diagnostic prompts read each script’s last update, owner, duplicates and conflicts; a deep-reasoning prompt consolidates the bases.</li>
+              <li><strong>Evaluation:</strong> a generator creates thousands of synthetic questions from the scripts themselves; an evaluator measures completeness, flags hallucinations and checks safety.</li>
+            </ul>
+          </details>
+          <div class="spacer"></div>
+          <div class="tags"><span class="chip ax">AX · evaluation</span><span class="chip">RAG</span><span class="chip">Knowledge bases</span><span class="chip">Synthetic questions</span></div>
+        </article>
+        <article class="case reveal" id="case-02">
+          <div class="case-kicker"><span class="idx">02 ·</span> Data product</div>
+          <h3>Synthetic curators: from samples of 30 conversations to all of them</h3>
           <span class="badge">450,000+ interactions · 35× manual capacity</span>
           <dl>
-            <dt>Before</dt>
-            <dd>A human curator could only reach samples of 30 conversations per agent each sprint. Priorities depended on perception, and almost every dislike became a content problem.</dd>
+            <dt>Context</dt>
+            <dd>A curator could only read 30 conversations per AI agent each sprint. Priorities came down to perception, and almost every dislike was treated as a content problem.</dd>
             <dt>Delivery</dt>
-            <dd>An <strong>agent with two skills</strong>: one investigates production conversations, the other compares how the agents' instructions perform. The human curator picks the analyses, approves the plan and gets hypotheses and action plans by layer, with each finding tagged as evidence, inference or hypothesis.</dd>
+            <dd>I came up with an <strong>agent that reads production conversations</strong> and compares how each copilot’s instructions perform. The curator picks the analyses, approves the plan and gets hypotheses and action plans back.</dd>
             <dt class="result">Result</dt>
-            <dd class="result"><strong>450,000+ interactions</strong> analyzed by human and synthetic curators. The findings led to <strong>191 revised procedures</strong>, 9 new ones and 4 new instruction prompts. In one copilot, <strong>35× the manual capacity</strong>; in a pilot, <strong>+32 pts in likes</strong>. Most failures were in <strong>retrieval</strong>, not content, which pointed prioritization to the right layer.</dd>
+            <dd class="result"><strong>450,000+ interactions</strong> analyzed by human and synthetic curators, leading to <strong>191 revised procedures</strong> and 9 new ones. In one copilot, <strong>35× the manual capacity</strong>; in a pilot, <strong>+32 points in likes</strong>.</dd>
+          </dl>
+          <details class="how">
+            <summary>How it works</summary>
+            <ul>
+              <li>Two skills: one investigates production conversations, the other compares how the agents’ instructions perform.</li>
+              <li>Each finding is tagged as evidence, inference or hypothesis, and action plans are split by layer.</li>
+              <li>The analyses also produced 4 new instruction prompts.</li>
+            </ul>
+          </details>
+          <div class="spacer"></div>
+          <div class="tags"><span class="chip ax">AX · evaluation</span><span class="chip ax">AX · people with agents</span><span class="chip">Curation</span><span class="chip">Agent + skills</span><span class="chip">Human in the loop</span></div>
+        </article>
+        <article class="case reveal" id="case-03">
+          <div class="case-kicker"><span class="idx">03 ·</span> Content adoption and governance</div>
+          <h3>Rewriting service scripts at scale: the megaprompt revises, the expert decides</h3>
+          <span class="badge">−73% rewriting time · from 7 to 409 technical sheets</span>
+          <dl>
+            <dt>Context</dt>
+            <dd>The scripts behind the copilot were long, outdated and sometimes in conflict. Review was manual, and the weight fell on subject-matter experts.</dd>
+            <dt>Delivery</dt>
+            <dd>A <strong>megaprompt</strong> that returns the script in the area’s editorial standard and flags gaps and conflicts. Nothing is published until an expert validates it. Within four months, the tool had become the process.</dd>
+            <dt class="result">Result</dt>
+            <dd class="result"><strong>−73% rewriting time</strong> on a 60-page script: 60 hours planned, <strong>16 spent</strong>. Output went from 7 to <strong>409 technical sheets</strong>, about 3× the team’s capacity. An outside consultancy adopted the workflow as its standard.</dd>
+          </dl>
+          <details class="how">
+            <summary>How it works</summary>
+            <ul>
+              <li>The megaprompt revises the existing script; it doesn’t write a new one from scratch.</li>
+              <li>It gained a conversational version with four functions, plus dashboards linking coverage, stale content and the area’s goals.</li>
+              <li>The 60 hours are the estimate for the same script under the hybrid process.</li>
+              <li>Around 190 content writers and experts joined the launch community, and other areas asked for the solution.</li>
+            </ul>
+          </details>
+          <div class="spacer"></div>
+          <div class="tags"><span class="chip ax">AX · agent as user</span><span class="chip">Megaprompt</span><span class="chip">Content governance</span><span class="chip">Adoption</span></div>
+        </article>
+        <article class="case reveal" id="case-04">
+          <div class="case-kicker"><span class="idx">04 ·</span> Agent harness</div>
+          <h3>Knowledge base review with an audit: AI writes, code checks, the curator approves</h3>
+          <span class="badge">Working prototype in 2 days · from 31 to 5 discrepancies in 1 round</span>
+          <dl>
+            <dt>Context</dt>
+            <dd>With a single prompt, the AI wrote, validated and even declared its own work ready. On large bases, answers hit the output limit and whole sections were lost.</dd>
+            <dt>Delivery</dt>
+            <dd>I built a <strong>harness</strong>, an app around the model that splits the work: AI writes in parts, code assembles and audits, and only what doesn’t match goes back to the model. The curator decides what gets published.</dd>
+            <dt class="result">Result</dt>
+            <dd class="result">When merging two bases, discrepancies fell from <strong>31 to 5</strong> after one round of fixes. That figure comes from a replay on the final version; the full run, on the first version of the fix, ended at 12.</dd>
+          </dl>
+          <details class="how">
+            <summary>How it works</summary>
+            <ul>
+              <li>Streamlit, built with Devin and connected to the bank’s internal LLM platform.</li>
+              <li>Up to 8 parallel calls by subsection; if an answer hits the output limit, the app splits that part and retries. A fix that makes the audit worse is rolled back.</li>
+              <li>Targeted fixes cut uncached input from 215k to 67k tokens and output from 71k to 11k.</li>
+              <li>The same case ran on GPT-4.1, GPT-5.2 and Claude Sonnet 5: the most complete was about 8× slower, and the default landed in the middle.</li>
+            </ul>
+          </details>
+          <div class="spacer"></div>
+          <div class="tags"><span class="chip ax">AX · agent as user</span><span class="chip ax">AX · evaluation</span><span class="chip">Harness</span><span class="chip">Deterministic code</span><span class="chip">Prototype</span></div>
+        </article>
+        <article class="case reveal" id="case-05">
+          <div class="case-kicker"><span class="idx">05 ·</span> Agent-assist copilot</div>
+          <h3>Copilot answers: service reps read less and find more</h3>
+          <span class="badge">11 of 12 agents in production · −39.8% estimated time per interaction</span>
+          <dl>
+            <dt>Context</dt>
+            <dd>The AI agents that support service reps gave long, loosely structured answers, which reps had to interpret with a customer on the line.</dd>
+            <dt>Delivery</dt>
+            <dd>I optimized the agents one by one, with answers split into summary, key points, criteria and next steps. I won over each squad with <strong>paired tests</strong> and research alongside service reps.</dd>
+            <dt>Trade-off</dt>
+            <dd>Stricter guardrails pushed “I can’t answer that” responses from 4% to 8%. We agreed with the PMs that safety was worth it and, after more prompt work, the rate went back to 4% with the gains intact.</dd>
+            <dt class="result">Result</dt>
+            <dd class="result"><strong>−39.8% estimated time per interaction</strong> across the 9 agents with complete measurement and <strong>+26 points of average completeness</strong>. 89.4% of the gain came from reps reading less, not from the model answering faster.</dd>
+          </dl>
+          <details class="how">
+            <summary>How it works</summary>
+            <ul>
+              <li>256 to 1,007 question-and-answer pairs per agent before each release.</li>
+              <li>Time per interaction adds latency and reading time, estimated at about 200 words per minute.</li>
+              <li>In one real case, the answer went from 923 to 405 characters and stayed correct.</li>
+            </ul>
+          </details>
+          <div class="spacer"></div>
+          <div class="tags"><span class="chip ax">AX · agent as user</span><span class="chip ax">AX · people with agents</span><span class="chip">Prompt engineering</span><span class="chip">Paired testing</span><span class="chip">Research with reps</span></div>
+        </article>
+        <article class="case reveal" id="case-06">
+          <div class="case-kicker"><span class="idx">06 ·</span> Curation at scale</div>
+          <h3>IVR curation: more calls covered, less human listening</h3>
+          <span class="badge">74% of the period’s calls in 1 run · an estimated 45% less listening</span>
+          <dl>
+            <dt>Context</dt>
+            <dd>The team scanned spreadsheets line by line and checked every audio file by ear.</dd>
+            <dt>Delivery</dt>
+            <dd>A <strong>megaprompt</strong> that recognizes the type of base and returns short cases with a verdict and a confidence level, and a <strong>web app</strong> where the team checks audio against transcripts, running entirely in the browser.</dd>
+            <dt class="result">Result</dt>
+            <dd class="result">Tens of thousands of phrases curated in one run, covering <strong>74% of calls</strong> in the period analyzed, and an <strong>estimated 45% saving</strong> in human review. Audio above 85% similarity no longer needs listening.</dd>
           </dl>
           <div class="spacer"></div>
-          <div class="tags"><span class="chip ax">AX · evaluation</span><span class="chip ax">AX · people with agents</span><span class="chip">Curation</span><span class="chip">Agent + skills</span><span class="chip">Human in the loop</span><span class="chip">Data Product</span></div>
+          <div class="tags"><span class="chip ax">AX · evaluation</span><span class="chip">IVR</span><span class="chip">ASR</span><span class="chip">Privacy</span></div>
         </article>
-
-        <article class="case reveal" id="case-02">
-          <div class="case-kicker"><span class="idx">02 —</span> Enablement &amp; facilitation</div>
-          <h3>AI enablement: from local experience to organizational capability</h3>
+        <article class="case reveal" id="case-07">
+          <div class="case-kicker"><span class="idx">07 ·</span> Tone of voice</div>
+          <h3>Shorter WhatsApp messages with nothing lost</h3>
+          <span class="badge">133 messages adapted · −18% length</span>
+          <dl>
+            <dt>Context</dt>
+            <dd>Service tracking messages were long and off the channel’s writing guide, with inconsistencies that were hard to spot by reading.</dd>
+            <dt>Delivery</dt>
+            <dd>A <strong>content design agent</strong> that writes and audits: it adapts to the WhatsApp tone, counts characters and checks line by line whether any operational detail went missing.</dd>
+            <dt class="result">Result</dt>
+            <dd class="result"><strong>133 messages</strong> across accounts, insurance and mortgages, from 322 to 263 characters on average, with <strong>no information lost</strong>. The team that owns them came to use the agent every day.</dd>
+          </dl>
+          <div class="spacer"></div>
+          <div class="tags"><span class="chip ax">AX · agent as user</span><span class="chip">Content design</span><span class="chip">WhatsApp</span><span class="chip">Audit</span></div>
+        </article>
+        <article class="case reveal" id="case-08">
+          <div class="case-kicker"><span class="idx">08 ·</span> Customer experience</div>
+          <h3>Declined card purchases: from internal answer to words ready for the customer</h3>
+          <span class="badge">Shipped to production · 4,131 conversations analyzed</span>
+          <dl>
+            <dt>Context</dt>
+            <dd>Service reps got system answers in internal jargon and decided on their own what they could tell the customer, and how.</dd>
+            <dt>Delivery</dt>
+            <dd>A module that turns the answer into <strong>ready-to-say wording for chat and voice</strong>, with six guardrails and the pillars of the service guide: what can be said, in what order and what never goes in.</dd>
+            <dt class="result">Result</dt>
+            <dd class="result">Measurement showed where to act: the <strong>close</strong> of the conversation. When the rep confirmed the issue was resolved, <strong>2-day callbacks dropped to zero</strong> in the sample.</dd>
+          </dl>
+          <details class="how">
+            <summary>How it works</summary>
+            <ul>
+              <li>3,304 blind judgments (118 calls × 28 criteria), cross-checked against callbacks, transfers and CSAT.</li>
+            </ul>
+          </details>
+          <div class="spacer"></div>
+          <div class="tags"><span class="chip ax">AX · people with agents</span><span class="chip ax">AX · evaluation</span><span class="chip">Credit cards</span><span class="chip">Chat and voice</span><span class="chip">Guardrails</span></div>
+        </article>
+        <article class="case reveal" id="case-09">
+          <div class="case-kicker"><span class="idx">09 ·</span> Prompt governance</div>
+          <h3>Prompt changes decided by measurement, with an expert as tiebreaker</h3>
+          <span class="badge">4,500 conversations compared · 1 false improvement caught</span>
+          <dl>
+            <dt>Context</dt>
+            <dd>Changes to the prompt that classifies conversations were approved on reading impressions, with no comparison between versions.</dd>
+            <dt>Delivery</dt>
+            <dd>A three-step cycle: an agent proposes the new version, a <strong>web app</strong> measures both on the same conversations, and the <strong>expert</strong> settles the disagreements.</dd>
+            <dt class="result">Result</dt>
+            <dd class="result">Out of 4,500 conversations, the test isolated <strong>1,538 decisive cases</strong> (34.2% disagreement) for the expert to review. It also caught an improvement that only looked like one.</dd>
+          </dl>
+          <details class="how">
+            <summary>How it works</summary>
+            <ul>
+              <li>The web app is deterministic: the same input always gives the same measurement. The round closed with 100% adherence to the output contract.</li>
+              <li>A quality gain is declared only after the answer key is checked.</li>
+            </ul>
+          </details>
+          <div class="spacer"></div>
+          <div class="tags"><span class="chip ax">AX · evaluation</span><span class="chip">Taxonomy</span><span class="chip">Paired testing</span><span class="chip">Governance</span></div>
+        </article>
+        <article class="case reveal" id="case-10">
+          <div class="case-kicker"><span class="idx">10 ·</span> Enablement and facilitation</div>
+          <h3>AI enablement: every session ends with an agent ready for the next day</h3>
           <span class="badge">12 workshops and sessions in 2025–2026 · 50+ agents published</span>
           <dl>
-            <dt>Before</dt>
-            <dd>Squads learned AI in isolation: prompt and agent questions resolved in one-off meetings, with no recurring support structure and no assets the team could reuse.</dd>
+            <dt>Context</dt>
+            <dd>Each squad was learning AI on its own. Questions turned into one-off meetings, with no ongoing support and no material the team could reuse.</dd>
             <dt>Delivery</dt>
-            <dd>Every session ends with an agent ready to use the next day. Team questions turn into <strong>reusable assets</strong>: shareable skills, comparative technical reports and executive stability analyses.</dd>
-            <dt>Examples</dt>
-            <dd><em>Scaling productivity without scaling risk</em> (talk)<br><em>Evaluating AI agents (evals)</em> (training)<br><em>AI Canvas: customer service copilot</em> (workshop)<br><em>Knowledge bases for AI in banking service</em> (workshop)<br><em>AI agents for everyday productivity</em> (session)</dd>
+            <dd>Workshops, talks and hands-on sessions, plus a way to turn the team’s questions into <strong>reusable assets</strong>: skills, comparative reports and a central library of prompts and best practices.</dd>
             <dt class="result">Result</dt>
-            <dd class="result">The model starts from local experience and evolves into <strong>organizational capability</strong>: recurring community of practice, centralized library of prompts, skills, diagnostics and best practices, AI evaluation framework (stability, divergence and quality) and training of multipliers across squads. In Copilot 365 alone, <strong>50+ agents</strong> are published across six families: prompt and agent engineering, AI quality and curation, team research (evals, context engineering, experimental statistics), service blueprints and journeys, productivity and leadership, and content.</dd>
+            <dd class="result">A community of practice with recurring sessions, <strong>champions trained across squads</strong>, an AI evaluation framework and <strong>50+ agents published</strong> in Copilot 365.</dd>
           </dl>
+          <details class="how">
+            <summary>How it works</summary>
+            <ul>
+              <li><strong>Examples:</strong> <em>Scaling productivity without scaling risk</em> (talk), <em>Evaluating AI agents</em> (evals training), <em>AI Canvas: customer service copilot</em> (workshop), <em>Knowledge bases for AI in banking service</em> (workshop) and <em>AI agents for everyday productivity</em> (session).</li>
+              <li><strong>Six families of agents:</strong> prompt and agent engineering; AI quality and curation; team research (evals, context engineering, experimental statistics); service blueprints and journeys; productivity and leadership; content.</li>
+              <li><strong>Evaluation framework:</strong> stability, divergence and quality.</li>
+            </ul>
+          </details>
           <div class="spacer"></div>
-          <div class="tags"><span class="chip ax">AX · people with agents</span><span class="chip">Training</span><span class="chip">Facilitation</span><span class="chip">SOP taxonomy</span><span class="chip">Assets</span><span class="chip">Champions</span></div>
-        </article>
-
-        <article class="case reveal" id="case-03">
-          <div class="case-kicker"><span class="idx">03 —</span> Quality &amp; capacity</div>
-          <h3>Prompt re-engineering for the agent-assist copilot</h3>
-          <span class="badge">11/12 agents in production · −39.8% estimated time per interaction</span>
-          <dl>
-            <dt>Before</dt>
-            <dd>Long, loosely structured answers with low completeness that depended on how each agent read them.</dd>
-            <dt>Delivery</dt>
-            <dd>A new answer format (<strong>Prompt V2</strong>): summary, key points, applicable criteria and next steps. Wave V2.2 under way, reducing fallbacks.</dd>
-            <dt class="result">Result</dt>
-            <dd class="result"><strong>−39.8% estimated time per interaction</strong> (latency plus reading time estimated at ~200 words/min) across the 9 agents with complete measurement and <strong>+26 pts of average completeness</strong>. 89.4% of the gain comes from agents reading less, not from the model answering faster.</dd>
-          </dl>
-          <div class="spacer"></div>
-          <div class="tags"><span class="chip ax">AX · agent as user</span><span class="chip ax">AX · people with agents</span><span class="chip">Copilot</span><span class="chip">Prompts V2</span><span class="chip">Reading time</span><span class="chip">Completeness</span></div>
-        </article>
-
-        <article class="case reveal" id="case-04">
-          <div class="case-kicker"><span class="idx">04 —</span> Content at scale</div>
-          <h3>Megaprompt that rewrites service scripts for contact centers</h3>
-          <span class="badge">3× capacity · 7 → 409 technical sheets</span>
-          <dl>
-            <dt>Before</dt>
-            <dd>Slow, manual script production, with all the conversion and standardization work on subject-matter experts (SMEs).</dd>
-            <dt>Delivery</dt>
-            <dd>A pipeline of <strong>two chained megaprompts</strong>: the first converts with full fidelity, the second curates with editorial criteria and flags open issues. Only the SME decides content.</dd>
-            <dt class="result">Result</dt>
-            <dd class="result"><strong>244% acceleration</strong> and 409 technical sheets by Nov 2026 (171 in Sep 2026). The biggest jumps came right after SMEs started using it (+56 in July, +47 in August).</dd>
-          </dl>
-          <div class="spacer"></div>
-          <div class="tags"><span class="chip ax">AX · agent as user</span><span class="chip">Megaprompt</span><span class="chip">Knowledge System</span><span class="chip">SMEs</span><span class="chip">Scale</span></div>
-        </article>
-
-        <article class="case reveal" id="case-05">
-          <div class="case-kicker"><span class="idx">05 —</span> Tone of voice</div>
-          <h3>Tone-of-voice agent for service tracking messages on WhatsApp</h3>
-          <span class="badge">133 templates adapted · −17% length</span>
-          <dl>
-            <dt>Before</dt>
-            <dd>Long operational templates outside the channel's writing guide, with inconsistencies that were hard to find by reading.</dd>
-            <dt>Delivery</dt>
-            <dd>A content design agent (<strong>writer + audit, v9</strong>) that rewrites in the WhatsApp tone, counts characters and audits line by line, keeping every operational detail.</dd>
-            <dt class="result">Result</dt>
-            <dd class="result"><strong>133 templates</strong> across accounts, insurance and mortgages; average of 322 → 263 characters <strong>with no information loss</strong>. In daily use by the team that owns these messages.</dd>
-          </dl>
-          <div class="spacer"></div>
-          <div class="tags"><span class="chip ax">AX · agent as user</span><span class="chip">Content Design</span><span class="chip">WhatsApp</span><span class="chip">Audit</span><span class="chip">In use</span></div>
-        </article>
-
-        <article class="case reveal" id="case-06">
-          <div class="case-kicker"><span class="idx">06 —</span> Curation at scale</div>
-          <h3>Data-driven curation and audio review for the IVR</h3>
-          <span class="badge">Tens of thousands of phrases in 1 run · an estimated 45% less listening</span>
-          <dl>
-            <dt>Before</dt>
-            <dd>Curation by scanning spreadsheets line by line, and human review of every audio file.</dd>
-            <dt>Delivery</dt>
-            <dd><strong>Megaprompt V6</strong> that recognizes the type of base and returns mini-cases with a verdict and confidence, plus a <strong>review web app</strong> for audio and transcripts that runs entirely in the browser.</dd>
-            <dt class="result">Result</dt>
-            <dd class="result"><strong>74% of calls in the period analyzed</strong> covered in one run and an <strong>estimated 45% saving</strong> in human review: audio above 85% similarity no longer needs listening.</dd>
-          </dl>
-          <div class="spacer"></div>
-          <div class="tags"><span class="chip ax">AX · evaluation</span><span class="chip">IVR</span><span class="chip">Curation</span><span class="chip">ASR</span><span class="chip">Privacy</span></div>
-        </article>
-
-        <article class="case reveal" id="case-07">
-          <div class="case-kicker"><span class="idx">07 —</span> Prompt governance</div>
-          <h3>Deterministic improvement cycle for the customer service transcript taxonomy</h3>
-          <span class="badge">4,500 paired conversations · 100% contract adherence</span>
-          <dl>
-            <dt>Before</dt>
-            <dd>Classification prompt changes approved on reading impressions, with no comparable measurement between versions.</dd>
-            <dt>Delivery</dt>
-            <dd>A cycle across three environments: the <strong>agent</strong> proposes the challenger, a <strong>deterministic web app</strong> measures both versions on the same conversations, and the <strong>expert</strong> settles the disagreements.</dd>
-            <dt class="result">Result</dt>
-            <dd class="result">The v3 × v4 round isolated <strong>1,538 decisive cases</strong> (34.2% disagreement) for curation. A quality gain is declared only after the answer key is checked, and the cycle caught a false win.</dd>
-          </dl>
-          <div class="spacer"></div>
-          <div class="tags"><span class="chip ax">AX · evaluation</span><span class="chip">Taxonomy</span><span class="chip">Paired test</span><span class="chip">Governance</span><span class="chip">SME</span></div>
-        </article>
-
-        <article class="case reveal" id="case-08">
-          <div class="case-kicker"><span class="idx">08 —</span> Customer experience</div>
-          <h3>Turning operational answers into customer-ready messages in credit card journeys</h3>
-          <span class="badge">In production · 4,131 conversations analyzed</span>
-          <dl>
-            <dt>Before</dt>
-            <dd>Agents translated internal jargon on their own and decided what could be said to the customer.</dd>
-            <dt>Delivery</dt>
-            <dd>A module that produces <strong>ready-to-say responses for chat and voice</strong>, with six guardrails and the pillars of the bank's service guide.</dd>
-            <dt>Measurement</dt>
-            <dd><strong>3,304 blind judgments</strong> (118 calls × 28 criteria), joined with callbacks, transfers and CSAT.</dd>
-            <dt class="result">Diagnosis</dt>
-            <dd class="result">The bottleneck is <strong>closing</strong> the conversation: when the agent confirms the customer&rsquo;s issue was resolved, <strong>2-day callbacks drop to zero</strong> in the sample.</dd>
-          </dl>
-          <div class="spacer"></div>
-          <div class="tags"><span class="chip ax">AX · people with agents</span><span class="chip ax">AX · evaluation</span><span class="chip">Credit cards</span><span class="chip">Chat + voice</span><span class="chip">Guardrails</span><span class="chip">Blind review</span></div>
-        </article>
-
-        <article class="case reveal" id="case-09">
-          <div class="case-kicker"><span class="idx">09 —</span> Agent harness</div>
-          <h3>A knowledge base review harness: the LLM writes, the code audits</h3>
-          <span class="badge">Working prototype in 2 days · 31 → 5 discrepancies in 1 round</span>
-          <dl>
-            <dt>Before</dt>
-            <dd>Reviewing and merging knowledge bases with a single megaprompt left everything to the model: writing, validating and saying whether the output was ready. On large bases, responses hit the output limit and whole sections were lost.</dd>
-            <dt>Delivery</dt>
-            <dd>A Streamlit <strong>harness</strong> around the model, built with Devin and connected to the bank&rsquo;s internal LLM platform. The <strong>LLM plans and writes</strong> each subsection, with up to 8 calls in parallel; if a response hits the output limit, the app splits the part and retries. <strong>Code prepares, assembles and audits</strong>, offline. Only the passages with discrepancies go back to the model, and a fix that makes the audit worse is rolled back. A passing audit is not an approval: the curator decides what gets published.</dd>
-            <dt class="result">Result</dt>
-            <dd class="result">In a case merging two bases, discrepancies dropped from <strong>31 to 5</strong> after one targeted fix round (in a replay on the final version; the full run, on the first version of the fix, ended at 12), which also cut uncached input from <strong>215k to 67k tokens</strong> and output from 71k to 11k. The same case ran on three models (GPT-4.1, GPT-5.2 and Claude Sonnet 5): the most complete was about 8× slower, and the default landed in the middle.</dd>
-          </dl>
-          <div class="spacer"></div>
-          <div class="tags"><span class="chip ax">AX · agent as user</span><span class="chip ax">AX · evaluation</span><span class="chip">Harness</span><span class="chip">Deterministic code</span><span class="chip">Human in the loop</span><span class="chip">Prototype</span></div>
+          <div class="tags"><span class="chip ax">AX · people with agents</span><span class="chip">Facilitation</span><span class="chip">Champions</span><span class="chip">Copilot 365</span></div>
         </article>
 
       </div>
@@ -640,19 +762,19 @@
         <a class="writing-all" href="https://medium.com/@rocdecastro" target="_blank" rel="noopener noreferrer">See all articles →</a>
       </div>
       <div class="medium-cards reveal">
+        <a class="medium-card" href="https://medium.com/design-bootcamp/found-in-translation-reading-designing-ai-interfaces-and-realizing-i-wasnt-alone-141577dce2aa" target="_blank" rel="noopener noreferrer">
+          <span class="medium-card-tag">Designing AI Interfaces</span>
+          <span class="medium-card-title">Found in translation: reading Designing AI Interfaces and realizing I wasn’t alone</span>
+          <span class="medium-card-link">Read on Medium →</span>
+        </a>
+        <a class="medium-card" href="https://medium.com/design-bootcamp/vibe-cloning-clone-the-results-of-your-best-ai-conversation-to-share-with-your-team-and-save-b211fd7f80e3" target="_blank" rel="noopener noreferrer">
+          <span class="medium-card-tag">Vibe cloning</span>
+          <span class="medium-card-title">Vibe cloning: turn your best AI conversation into a reusable skill</span>
+          <span class="medium-card-link">Read on Medium →</span>
+        </a>
         <a class="medium-card" href="https://medium.com/design-bootcamp/why-training-people-in-prompting-isnt-changing-the-game-in-your-genai-products-1e2e28ad7f40" target="_blank" rel="noopener noreferrer">
           <span class="medium-card-tag">Gulf of Envisioning</span>
-          <span class="medium-card-title">Why training people in prompting isn&rsquo;t changing the game in your GenAI products</span>
-          <span class="medium-card-link">Read on Medium →</span>
-        </a>
-        <a class="medium-card" href="https://medium.com/design-bootcamp/when-the-entire-company-ends-up-in-a-relationship-crisis-with-its-ai-product-01fdfbedd719" target="_blank" rel="noopener noreferrer">
-          <span class="medium-card-tag">AI products</span>
-          <span class="medium-card-title">When the entire company ends up in a relationship crisis with its AI product</span>
-          <span class="medium-card-link">Read on Medium →</span>
-        </a>
-        <a class="medium-card" href="https://medium.com/design-bootcamp/the-risk-of-shortcut-thinking-with-ai-in-corporate-strategy-a52d221fc42f" target="_blank" rel="noopener noreferrer">
-          <span class="medium-card-tag">AI governance</span>
-          <span class="medium-card-title">The risk of &ldquo;shortcut thinking&rdquo; with AI in corporate strategy</span>
+          <span class="medium-card-title">Why training people in prompting isn’t changing the game in your GenAI products</span>
           <span class="medium-card-link">Read on Medium →</span>
         </a>
       </div>
@@ -668,7 +790,7 @@
         <div class="traj-grid">
           <div class="traj-card">
             <h3>Magalu</h3>
-            <p>Usability specialist, content designer and technical lead for Jr, Mid and Sr designers (2020–2023). The first conversational designer of Lu — <strong>the brain behind Magalu's virtual assistant and the first generative-AI virtual assistant at Magalu</strong>. Responsible for <strong>active order-tracking messages on WhatsApp</strong> (~1 million per day) and the transactional service flows they triggered.</p>
+            <p>Usability specialist, content designer and technical lead for Jr, Mid and Sr designers (2020–2023). I was Lu's first conversational designer and worked on <strong>Cérebro da Lu (Lu's Brain), Magalu's first generative AI assistant</strong>. Responsible for <strong>active order-tracking messages on WhatsApp</strong> (~1 million per day) and the transactional service flows they triggered.</p>
           </div>
           <div class="traj-card">
             <h3>Conversational AI for major brands</h3>
